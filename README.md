@@ -1,4 +1,5 @@
 # MoodSwings - Multi-Language Project Structure
+Prototype: mood-swings-c0e2nry0g-dev-adhrits-projects.vercel.app
 
 This is a reorganized version of the MoodSwings landing page with a clean, maintainable multi-language structure.
 
@@ -175,3 +176,4 @@ Moodswings/
 
 **Last Updated**: January 2026  
 **Developed by**: Adhrit
+
